@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>O Fio das Civilizações</title>
+<meta name="claude:search" content="Linha do tempo ilustrada da história das civilizações e das cidades, da pré-história à era digital. O leitor segue fios temáticos e escreve os próprios elos entre as épocas. Visual de gravuras e um rio do tempo.">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef0e9;--card:#fbfcf8;--ink:#17302f;--soft:#4d6361;--river:#a8721c;--line:#c3ccc4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1f20;--card:#172b2c;--ink:#e8ecdf;--soft:#a6bab5;--river:#e0aa4c;--line:#35504f}}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Alegreya,Georgia,serif}
+main,header{max-width:640px;margin:auto;padding:0 16px}
+h1{font-size:2.5rem;line-height:1.05;font-weight:900;margin:28px 0 8px}
+h2{margin:0;font-size:1.45rem;line-height:1.2}
+nav{position:sticky;top:env(safe-area-inset-top,0);background:var(--bg);z-index:2;display:flex;gap:8px;overflow-x:auto;padding:10px 16px;max-width:640px;margin:auto}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--bg);z-index:3}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:5px 14px;white-space:nowrap}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+ol{list-style:none;margin:12px 0;padding:0 0 0 22px;border-left:5px solid var(--river)}
+li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px;margin-bottom:26px}
+li:before{content:"";position:absolute;left:-33px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--river)}
+.d{color:var(--river);font-weight:700}
+svg{display:block;width:100%;max-height:120px;margin:10px 0;fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+ul{padding-left:18px;margin:8px 0}
+a{color:var(--river)}
+.elo{border-top:2px dashed var(--river);padding-top:8px;margin:10px 0 0}
+details{margin-top:10px}summary{cursor:pointer;color:var(--soft)}
+textarea{width:100%;box-sizing:border-box;min-height:70px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px;margin-top:6px}
+#meus{white-space:pre-wrap}
+</style></head><body>
+<header><h1>O Fio das Civilizações</h1>
+<p>Da fogueira à internet. Leia em ordem, ou toque num fio para ver como uma mesma invenção atravessa os séculos. Cada época traz a ligação com a anterior.</p></header>
+<nav id="nav" aria-label="Fios da história"></nav>
+<main><ol id="t"></ol>
+<h2>Fontes e créditos</h2>
+<p><b>Consulta de dezembro de 2026, primeiro grupo:</b> Neolítico, Mesopotâmia, Egito, Caral e Vale do Indo, com o link em cada cartão (datas e pontos principais, não cada frase). Caral, pelo <a href="https://whc.unesco.org/en/list/1269/" target="_blank" rel="noopener">Centro do Patrimônio Mundial da UNESCO</a>.</p>
+<p><b>Base de dados para aprofundar:</b> <a href="https://seshatdatabank.info/datasets/" target="_blank" rel="noopener">Seshat: Global History Databank</a>, sobre sociedades do Neolítico à Revolução Industrial. Referência: Turchin, P. e outros (2020), <a href="https://escholarship.org/content/qt4wj1j1vb/qt4wj1j1vb.pdf" target="_blank" rel="noopener">The Equinox2020 Seshat Data Release</a>, Cliodynamics, licença CC BY 4.0.</p>
+<p>Os demais textos são um resumo de conhecimento histórico geral, redigido por IA (Claude), e não foram conferidos item por item nessas fontes. As gravuras são desenhos esquemáticos feitos para este app.</p>
+<p><b>Estudo aprofundado:</b> os textos de todos os cartões podem ser lidos sem internet e foram escritos por IA. Para a China, consultei a <a href="https://www.worldhistory.org/trans/pt/1-467/china-antiga" target="_blank" rel="noopener">World History Encyclopedia</a> e o <a href="https://www.todamateria.com.br/china-antiga/" target="_blank" rel="noopener">Toda Matéria</a> (pontos gerais); os demais textos de estudo vêm do conhecimento geral da IA e não foram conferidos um a um. Os links dos cartões abrem buscas nos sites indicados.</p>
+<h2>Minhas anotações</h2><p id="meus"></p></main>
+<script>
+const F={tudo:"Tudo",c:"Cidades",e:"Escrita",l:"Leis e poder",t:"Técnica"};
+const S=d=>`<svg viewBox="0 0 200 90" role="img" aria-label="Gravura ilustrativa"><path d="${d}"/></svg>`;
+const D=[
+["Pré-história: Paleolítico","c. 3,3 milhões – 10000 a.C.",
+"M10 80H190M80 80l40-8M80 72l40 8M100 70c-22-8-6-28 0-48 4 20 26 22 12 44M30 75l5-35 15-15 8 25-10 25z",
+["Primeiras ferramentas de pedra","Domínio do fogo","Homo sapiens surge na África (c. 300 mil anos) e se espalha","Pinturas nas cavernas"],
+{t:"Pedra lascada e fogo",e:"Desenhos nas paredes guardam ideias"},
+"Grupos que cooperam e transmitem saber puderam, depois, fixar-se num lugar."],
+["Neolítico: as primeiras aldeias","c. 10000 – 3500 a.C.",
+"M5 80H195M20 80V50l20-18 20 18v30M75 80V45l25-20 25 20v35M140 80V52l20-16 20 16v28M95 80V62h10v18",
+["Agricultura e criação de animais","Jericó e Çatalhöyük: povoados muito antigos","Cerâmica, tecelagem e, no fim do período, a roda"],
+{c:"A aldeia permanente",t:"Plantio, cerâmica e roda",l:"Chefes e conselhos organizam a colheita"},
+"A sobra de alimentos permitiu novas profissões, e as aldeias viraram cidades."],
+["Mesopotâmia","c. 3500 – 539 a.C.",
+"M10 80H190M35 80V62h130v18M55 62V44h90v18M75 44V28h50v16M90 28V16h20v12M95 80l5-36 5 36",
+["Sumérios erguem Uruk e Ur, entre os rios Tigre e Eufrates","Escrita cuneiforme","Código de Hamurábi (c. 1772 a.C.)","Babilônios estudam os astros e contam em base 60"],
+{c:"Uruk, uma das primeiras grandes cidades",e:"Cuneiforme em tábuas de argila",l:"Leis escritas de Hamurábi",t:"Irrigação e a hora de 60 minutos"},
+"Legou a escrita, a lei registrada e a matemática do tempo."],
+["Egito","c. 3150 – 30 a.C.",
+"M5 80H195M20 80L75 20l55 60M75 20l15 60M120 80l35-40 35 40M170 20a9 9 0 1 0 .1 0",
+["Unificação do Alto e Baixo Egito por volta de 3150 a.C.","Pirâmides de Gizé","Hieróglifos e papiro","Avanços em medicina e calendário de 365 dias"],
+{c:"Mênfis e Tebas às margens do Nilo",e:"Hieróglifos em papiro",l:"O faraó, rei e deus",t:"Engenharia monumental e calendário"},
+"Seu calendário serviu de base ao romano, ancestral do nosso."],
+["Caral, nas Américas","c. 3000 – 1800 a.C.",
+"M5 80H195M25 80l20-35h50l20 35M58 80l8-35h8l8 35M155 80a30 9 0 1 0 .1-18a30 9 0 1 0-.1 18",
+["Uma das cidades mais antigas das Américas, no atual Peru","Pirâmides de plataforma e praças circulares","Flautas e cordões com nós"],
+{c:"Cidade planejada, sem sinais claros de guerra",t:"Algodão irrigado"},
+"Mostra que cidades nasceram em vários lugares, de forma independente."],
+["Vale do Indo","c. 2600 – 1900 a.C.",
+"M15 15h170v65H15zM15 37h170M15 59h170M70 15v65M130 15v65",
+["Harappa e Mohenjo-daro","Ruas em grade e esgotos","Pesos padronizados e comércio com a Mesopotâmia"],
+{c:"Planejamento urbano e saneamento",e:"Sinais ainda não decifrados",t:"Tijolos e medidas padrão"},
+"Antecipou problemas que toda cidade moderna enfrenta: água e esgoto."],
+["China antiga","c. 1600 a.C. – 220 d.C.",
+"M5 70L40 50l30 18 40-38 35 28 50-30M5 82L40 62l30 18 40-38 35 28 50-30M40 50V36h14v12M110 30V16h14v12",
+["Dinastias Shang, Zhou, Qin e Han","Confúcio ensina ética e governo","Unificação em 221 a.C. e Grande Muralha","Papel, seda e Rota da Seda"],
+{c:"Capitais como Anyang e Chang’an",e:"Caracteres que seguem em uso",l:"Funcionários escolhidos por mérito",t:"Papel e ferro fundido"},
+"O papel viajou até a Europa e preparou o caminho da imprensa."],
+["Fenícios","c. 1200 – 300 a.C.",
+"M40 62h120l-20 18H60zM100 62V12M100 18c35 8 40 26 0 36M10 85q12-8 24 0t24 0",
+["Cidades-porto de Tiro e Sídon","Grandes navegadores e comerciantes","Alfabeto de 22 letras"],
+{c:"Portos e colônias, como Cartago",e:"Alfabeto simples",t:"Navegação e tintura púrpura"},
+"Os gregos adaptaram seu alfabeto, que deu origem ao latino que você lê."],
+["Grécia antiga","c. 800 – 146 a.C.",
+"M30 30L100 8l70 22zM40 30v45M70 30v45M100 30v45M130 30v45M160 30v45M25 75h150v7H25z",
+["Cidades-Estado como Atenas e Esparta","Democracia em Atenas (para uma minoria de cidadãos)","Filosofia, teatro e Jogos Olímpicos","Alexandre espalha a cultura grega"],
+{c:"A pólis e a praça pública",e:"Alfabeto com vogais",l:"Democracia",t:"Geometria"},
+"Roma absorveu sua arte e seu pensamento."],
+["Roma","753 a.C. (tradição) – 476 d.C.",
+"M10 80V25h180v55M10 40h180M25 80V62a15 15 0 0 1 30 0v18M85 80V62a15 15 0 0 1 30 0v18M145 80V62a15 15 0 0 1 30 0v18",
+["Da república ao império","Estradas, aquedutos e concreto","Direito romano","Expansão do cristianismo; queda do Ocidente em 476"],
+{c:"Roma chega a cerca de um milhão de habitantes",e:"Latim, mãe do português",l:"Direito que inspira muitos códigos atuais",t:"Aquedutos e arcos"},
+"No Oriente, Bizâncio continuou até 1453; no Ocidente, surgiram reinos medievais."],
+["Mundo islâmico e Idade Média","476 – 1453",
+"M10 80H190M20 80V35h12V25h10v10h12v45M130 80V45a22 26 0 0 1 44 0v35M152 19v-9M80 80V50h30v30",
+["O islã surge no século VII","Sábios de Bagdá preservam e ampliam o saber","Algarismos indianos chegam à Europa pelos árabes","Castelos, catedrais e universidades"],
+{c:"Bagdá, Córdoba e os burgos europeus",e:"Traduções e livros copiados à mão",l:"Feudalismo, califados e a Magna Carta",t:"Álgebra, bússola e óptica"},
+"O saber guardado e traduzido alimentou o Renascimento."],
+["Reinos da África, maias, astecas e incas","c. 250 – 1590",
+"M5 80H195M20 80l12-15h8l8-15h8l8-15h20l8 15h8l8 15h8l12 15M68 35V22h16v13M140 80l8-50 8 50M165 80l8-35 8 35",
+["Império do Mali e os estudos em Timbuktu","Maias usam o zero e calendários precisos","Astecas erguem Tenochtitlán","Incas ligam os Andes por estradas"],
+{c:"Timbuktu, Tenochtitlán e Cusco",e:"Glifos maias e quipos incas",l:"Grandes impérios com tributos",t:"Terraços agrícolas"},
+"Parte foi destruída pela conquista e escravidão, mas vive na língua, na comida e na cultura do Brasil e das Américas."],
+["Renascimento e navegações","c. 1400 – 1700",
+"M45 62h110l-20 18H65zM75 62V15M125 62V15M55 22h40l-5 28H60zM108 22h36l-5 28h-26M10 85q12-8 24 0t24 0",
+["Imprensa de Gutenberg (c. 1450)","Colombo chega à América (1492) e Cabral ao Brasil (1500)","Copérnico, Galileu e Newton","Colonização e tráfico de africanos escravizados"],
+{c:"Portos coloniais, como Salvador (1549)",e:"Livros impressos em massa",l:"Impérios coloniais",t:"Caravela e método científico"},
+"Riqueza acumulada e ciência abriram caminho à indústria."],
+["Revoluções e indústria","c. 1760 – 1914",
+"M10 80H190V50l-35 15V50l-35 15V50l-35 15V30H45v50M50 30V12h14v18M57 10q10-12 25-5",
+["Máquina a vapor, ferrovias e fábricas","Independência dos EUA e Revolução Francesa","Brasil: independência (1822) e Abolição (1888)","Eletricidade, telefone e vacinas"],
+{c:"Êxodo para as cidades industriais",e:"Jornais e escola pública",l:"Constituições e direitos",t:"Vapor e eletricidade"},
+"A indústria deu ao mundo poder de produzir, e também de destruir."],
+["Século XX","1914 – 1991",
+"M100 8c18 14 18 40 8 58H92c-10-18-10-44 8-58zM92 52L76 74h18M108 52l16 22h-18M96 72l4 14 4-14M100 26a6 6 0 1 0 .1 0M160 20h1M35 35h1",
+["Duas guerras mundiais","ONU e Declaração dos Direitos Humanos (1948)","Guerra Fria e chegada à Lua (1969)","Brasília (1960); antibióticos e computador"],
+{c:"Metrópoles e arranha-céus",e:"Rádio e televisão",l:"Organismos internacionais",t:"Avião, átomo e computador"},
+"Os computadores ligados em rede mudaram tudo de novo."],
+["Era digital","1991 – hoje",
+"M100 45L35 20M100 45l65-25M100 45L45 75M100 45l60 30M35 20h130M100 37a8 8 0 1 0 .1 0M35 16a4 4 0 1 0 .1 0M165 16a4 4 0 1 0 .1 0M45 72a4 4 0 1 0 .1 0M160 72a4 4 0 1 0 .1 0",
+["Internet aberta ao público","Celulares inteligentes e globalização","Inteligência artificial","Desafios: clima, desigualdade e desinformação"],
+{c:"Mais da metade da humanidade vive em cidades",e:"Mensagens instantâneas",l:"Debate sobre regras para a rede",t:"Internet e IA"},
+"O próximo elo é seu: o que desta época ficará para o futuro?"]];
+let N={};try{N=JSON.parse(localStorage.getItem("elos"))||{}}catch(e){}
+for(const k in N)if(/^\d+$/.test(k)&&D[k]){N[D[k][0]]=N[k];delete N[k]}
+const espada="M100 8v55M84 63h32M100 63v18M94 14l6-8 6 8M40 40a22 22 0 1 0 44 0M116 40a22 22 0 1 0 44 0",cavalo="M50 80l10-30h50l15-30 20 10-5 12-15-4-5 42M70 50l-5 30M105 50l10 30M60 52l-20 14",barco="M25 55q75 35 150 0l10-20M25 55L15 35M100 68V10M70 15h60v30H70zM10 85q12-8 24 0t24 0",cupula="M40 80V50h120v30M60 50a40 38 0 0 1 80 0M100 12V3M85 80V65a15 15 0 0 1 30 0v15M20 80V20l8-10 8 10v60";
+D.splice(11,0,
+["Mouros na Península Ibérica","711 – 1492",cupula,["Árabes e berberes do norte da África chegam em 711","Córdoba se torna grande centro de saber","Alhambra, em Granada","Fim do domínio em 1492"],{c:"Córdoba e Granada",e:"Muitas palavras do português, como azeite e almofada",l:"Emirado e califado de Córdoba",t:"Irrigação, moinhos e astrolábio"},"Sua herança chegou ao Brasil com os portugueses."],
+["Vikings","793 – 1066",barco,["Navegadores da Escandinávia","Comércio e saques pela Europa","Chegam à América do Norte por volta do ano 1000"],{c:"Fundam ou ampliam Dublin e York",e:"Runas",l:"Assembleias chamadas thing",t:"Navios longos"},"Seus descendentes normandos conquistaram a Inglaterra em 1066."],
+["Mongóis","1206 – 1368",cavalo,["Gengis Khan une os povos das estepes","Um dos maiores impérios da história, com muita destruição","Rota da Seda protegida","Kublai Khan governa a China"],{c:"Karakorum, a capital",e:"Escrita própria adaptada do uigur",l:"Código Yassa",t:"Correio a cavalo e arco composto"},"Ligaram Ásia e Europa: circularam ideias, mercadorias e também a peste."],
+["Turcos otomanos","c. 1299 – 1922",cupula,["Conquistam Constantinopla em 1453","Auge com Solimão, o Magnífico","Império em três continentes"],{c:"Istambul",l:"Sultanato e códigos de leis",t:"Grandes canhões"},"O controle das rotas do Oriente ajudou a impulsionar as navegações."]);
+D.splice(10,0,
+["Germânicos","c. 500 a.C. – 600 d.C.",espada,["Godos, vândalos, saxões, lombardos e outros","Pressionam e ocupam o Império Romano","Odoacro depõe o último imperador do Ocidente em 476"],{c:"Aldeias e reinos sobre antigas cidades romanas",e:"Runas",l:"Direito baseado no costume",t:"Metalurgia do ferro"},"Deram origem a línguas como alemão, inglês e holandês."],
+["Francos","c. 250 – 843",espada,["Clóvis une os francos e se torna cristão","Carlos Martel vence os mouros perto de Poitiers (732)","Carlos Magno é coroado imperador (800)"],{c:"Paris e Aachen",e:"Escolas e a letra minúscula carolíngia",l:"Reino e vassalagem",t:"Uso crescente do arado pesado"},"A divisão do império em 843 esboçou a França e a Alemanha."],
+["Bizantinos","330 – 1453",cupula,["Constantinopla vira capital do Oriente","Código de Justiniano","Basílica de Santa Sofia"],{c:"Constantinopla",e:"Preservam textos gregos",l:"Direito romano organizado",t:"Grandes cúpulas"},"Seus sábios levaram manuscritos à Itália renascentista."],
+["Hunos","c. 370 – 469",cavalo,["Cavaleiros vindos das estepes","Átila ameaça Roma no século V"],{t:"Arco composto e cavalaria",l:"Confederação de povos"},"Seu avanço empurrou povos germânicos para dentro de Roma."],
+["Eslavos","c. 500 em diante","M10 80H190M30 80V45l30-25 30 25v35M120 80V40h30v40M118 40q17-35 34 0M135 12V4",["Expandem-se pelo leste europeu e Bálcãs","Cirilo e Metódio criam um alfabeto eslavo","Rus de Kiev"],{c:"Kiev e Novgorod",e:"Origem do alfabeto cirílico",l:"Principados"},"Deram origem a russos, poloneses, sérvios, ucranianos e outros."]);
+D.splice(8,0,
+["Celtas","c. 1200 a.C. – século I d.C.","M100 45c0-20 30-20 30 0s-30 35-55 15-15-55 25-55 60 25 55 55M100 45c0 12-16 12-16 0",["Povos da Gália, Britânia, Ibéria e outras regiões","Mestres em metais","Druidas guardavam leis e tradições","Muitos são conquistados por Roma"],{c:"Povoados fortificados (oppida)",e:"Tradição sobretudo oral",l:"Tribos, chefes e druidas",t:"Trabalho em ferro"},"Sobrevivem em línguas e festas da Irlanda, Escócia, Gales e Bretanha."],
+["Etruscos","c. 900 – 27 a.C.","M10 80H190M40 80V55a60 45 0 0 1 120 0v25M70 80V58a30 25 0 0 1 60 0v22",["Cidades na Itália central","Arte, túmulos e obras de drenagem"],{c:"Liga de cidades",e:"Alfabeto de origem grega",t:"Arco e drenagem"},"Influenciaram fortemente a Roma nascente."]);
+function meus(){document.getElementById("meus").textContent=D.map((d,i)=>N[d[0]]?d[0]+": "+N[d[0]]:"").filter(Boolean).join("\n\n")||"O que você anotar nos cartões aparece aqui."}
+function show(f){
+t.innerHTML=D.map((d,i)=>{const [n,q,g,fatos,fios,elo]=d;if(f!="tudo"&&!fios[f])return"";
+return`<li><div class="d">${q}</div><h2>${n}</h2>${S(g)}${f=="tudo"?`<ul>${fatos.map(x=>`<li_>${x}</li_>`.replace(/li_/g,"x")).join("")}</ul>`:`<p><b>${F[f]}:</b> ${fios[f]}</p>`}<p class="elo"><b>Ligação com o que veio antes:</b> ${L[i]}</p><p><b>O que passou adiante:</b> ${elo}</p><p><small>${C[n.slice(0,3)]?`Fonte consultada: <a href="${C[n.slice(0,3)][0]}" target="_blank" rel="noopener">${C[n.slice(0,3)][1]}</a>`:"Ainda não conferido em fonte."}</small></p>${estudo(n)}<details><summary>Minhas anotações (opcional)</summary><textarea data-i="${n}" aria-label="Meu elo sobre ${n}" placeholder="O que veio de antes? O que passou adiante?"></textarea></details></li>`}).join("").replace(/<x>/g,'<div class="f">• ').replace(/<\/x>/g,"</div>").replace(/<\/?ul>/g,"");
+t.querySelectorAll("textarea").forEach(a=>{a.value=N[a.dataset.i]||"";a.oninput=()=>{N[a.dataset.i]=a.value;try{localStorage.setItem("elos",JSON.stringify(N))}catch(e){}meus()}});
+nav.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f==f))}
+nav.innerHTML=Object.entries(F).map(([k,v])=>`<button data-f="${k}">${v}</button>`).join("");
+nav.onclick=e=>{const k=e.target.dataset.f;if(k){show(k);t.scrollIntoView()}};
+const Y={"Pré":-3300000,"Neo":-10000,"Mes":-3500,"Egi":-3150,"Car":-3000,"Val":-2600,"Chi":-1600,"Cel":-1200,"Fen":-1199,"Etr":-900,"Gré":-800,"Rom":-753,"Ger":-500,"Fra":250,"Rei":251,"Biz":330,"Hun":370,"Mun":476,"Esl":500,"Mou":711,"Vik":793,"Mon":1206,"Tur":1299,"Ren":1400,"Rev":1760,"Séc":1914,"Era":1991};
+D.sort((a,b)=>Y[a[0].slice(0,3)]-Y[b[0].slice(0,3)]);
+const L=[
+"Ponto de partida: o fogo, a ferramenta e a cooperação.",
+"Os grupos caçadores da Pré-história aprendem a plantar e passam a morar num só lugar.",
+"As aldeias neolíticas crescem entre dois rios; a irrigação traz sobra, cidade e escrita.",
+"Como na Mesopotâmia, um grande rio sustenta o Estado; no Nilo, ele se une sob um rei.",
+"Sem ligação conhecida com o Egito: do outro lado do mundo, outro povo também constrói cidade e pirâmides.",
+"Volta ao Velho Mundo: cidades de rio que comerciavam com a Mesopotâmia.",
+"Outro vale fértil, o do rio Amarelo, forma sua própria tradição de cidades e escrita.",
+"Enquanto a China crescia no Oriente, a Europa se organizava em tribos hábeis no metal.",
+"Na mesma época dos celtas, no Mediterrâneo, os fenícios ligam Egito e Ásia ao Ocidente por mar.",
+"Na Itália, os etruscos recebem pelo comércio o alfabeto de origem grega, herdeiro do fenício.",
+"A Grécia adapta o alfabeto fenício e transforma a cidade em espaço de debate.",
+"Roma aprende com etruscos e gregos e une o Mediterrâneo.",
+"Ao norte de Roma, os germânicos vivem na fronteira, comerciam, guerreiam e depois ocupam o império.",
+"Um desses povos germânicos, os francos, constrói um reino sobre a antiga Gália romana.",
+"Longe da Europa, África e Américas erguem seus próprios impérios; depois os oceanos vão ligá-los a ela.",
+"Enquanto o Ocidente romano se enfraquece, o Oriente mantém Roma viva em Constantinopla.",
+"Das estepes, os hunos pressionam germânicos e romanos, apressando a queda do Ocidente.",
+"Depois de Roma, três herdeiros se destacam: a cristandade latina, Bizâncio e o mundo islâmico.",
+"Com as migrações depois dos hunos, os eslavos ocupam o leste e recebem de Bizâncio fé e letras.",
+"O mundo islâmico chega à Península Ibérica e leva à Europa ciência e técnicas do Oriente.",
+"Enquanto os mouros dominam o sul, do norte os vikings abrem rotas e fundam reinos.",
+"Das mesmas estepes dos hunos surgem os mongóis, que reconectam Ásia e Europa.",
+"Depois da expansão mongol, os otomanos crescem e em 1453 encerram Bizâncio.",
+"Sábios, rotas dominadas pelos otomanos e técnicas árabes impulsionam a Europa para os oceanos.",
+"A riqueza colonial, a escravidão e a ciência alimentam fábricas e revoluções.",
+"A indústria e a disputa entre impérios levam às guerras mundiais e à tecnologia moderna.",
+"O computador e a rede, nascidos no século XX, unem o mundo quase em tempo real."];
+const W="https://www.worldhistory.org/",U="https://whc.unesco.org/en/list/",C={"Neo":[W+"Catalhoyuk/","World History Encyclopedia: Çatalhöyük"],"Mes":[W+"timeline/mesopotamia/","World History Encyclopedia: Mesopotâmia"],"Egi":[W+"Early_Dynastic_Period_In_Egypt/","World History Encyclopedia: unificação do Egito"],"Car":[U+"1269/","UNESCO: Caral-Supe"],"Val":[U+"138/","UNESCO: Mohenjo-daro"]};
+const T={"Pré":"Pré-história","Neo":"Neolítico","Egi":"Egito Antigo","Car":"Civilização de Caral","Val":"Civilização do Vale do Indo","Mun":"Idade Média e mundo islâmico","Rei":"Império do Mali, maias, astecas e incas","Ren":"Renascimento e Grandes Navegações","Rev":"Revolução Industrial","Era":"Era digital"};
+const A={
+"Chi":["A vida se organizou no vale do Rio Amarelo. Os Shang deixaram as primeiras inscrições conhecidas, em ossos usados para adivinhação. Os Zhou (c. 1046 a.C.) justificaram o poder pelo Mandato do Céu e viram nascer o confucionismo e o taoísmo.","Em 221 a.C., Qin Shi Huang unificou o país e padronizou escrita, moeda e medidas. A dinastia Han consolidou o império, abriu a Rota da Seda e difundiu o papel."],
+"Cel":["Não formaram um império: eram muitos povos com línguas aparentadas, ligados às culturas de Hallstatt e La Tène. Destacaram-se no ferro e na ourivesaria.","Saquearam Roma por volta de 390 a.C. Séculos depois, Júlio César conquistou a Gália. Muito do que sabemos vem de autores gregos e romanos, que tinham sua própria visão sobre eles."],
+"Fen":["Viviam onde hoje está sobretudo o Líbano, em cidades independentes como Biblos, Sidon e Tiro. Trocavam cedro, vidro e tecidos púrpura.","Fundaram colônias pelo Mediterrâneo, entre elas Cartago. Seu alfabeto, só de consoantes, era mais fácil de aprender que os sistemas com centenas de sinais."],
+"Etr":["Ocupavam a Etrúria, atual Toscana e arredores, em cidades aliadas entre si. Sua língua ainda é compreendida apenas em parte.","Reis de origem etrusca governaram Roma. Deixaram túmulos pintados e influenciaram a religião, os símbolos de poder e a engenharia romana."],
+"Gré":["O relevo montanhoso favoreceu cidades-Estado. Atenas criou uma democracia sem mulheres, escravizados e estrangeiros; Esparta organizou a vida em torno do exército.","Depois das guerras contra os persas e entre si, foram dominadas pela Macedônia. Alexandre (356–323 a.C.) levou a cultura grega até perto da Índia."],
+"Rom":["Passou por monarquia, república e império. Patrícios e plebeus disputaram direitos; as guerras contra Cartago abriram o domínio do Mediterrâneo.","Augusto tornou-se o primeiro imperador em 27 a.C. Em 395 o império foi dividido, e a parte ocidental caiu em 476."]};
+Object.assign(A,{
+"Pré":["O Paleolítico é a maior parte da história humana. Em pequenos grupos nômades, as pessoas caçavam, pescavam e coletavam. Várias espécies humanas existiram; algumas conviveram com o Homo sapiens, como os neandertais.","O fogo aquecia, protegia e permitia cozinhar. Ferramentas, sepultamentos e pinturas, como as de Lascaux, mostram planejamento e pensamento simbólico. No Brasil, a Serra da Capivara guarda muitas pinturas rupestres."],
+"Neo":["Com o fim da última glaciação, grupos de várias regiões passaram a cultivar plantas e criar animais, cada um em seu ritmo: trigo e cevada no Oriente Próximo, arroz na China, milho no México.","A vida fixa permitiu estocar alimentos e dividir o trabalho. Trouxe também doenças, desigualdade e disputas por terra. Em Çatalhöyük, as casas eram encostadas e a entrada era pelo teto."],
+"Mes":["Sumérios, acádios, babilônios e assírios se sucederam entre o Tigre e o Eufrates. Cada cidade tinha deuses próprios e templos, como os zigurates.","A escrita nasceu ligada ao controle de bens e depois registrou leis e poemas, como a Epopeia de Gilgamesh. Sargão de Acad formou um dos primeiros impérios. Em 539 a.C., os persas tomaram a Babilônia."],
+"Egi":["As cheias do Nilo renovavam o solo. A história se divide em Antigo, Médio e Novo Império, separados por períodos de crise.","O faraó era visto como divino, e os escribas cuidavam da administração. A crença na vida após a morte levou à mumificação. Depois de Alexandre, a dinastia grega de Ptolomeu governou até Cleópatra; em 30 a.C. o Egito virou província romana."],
+"Car":["Caral fica no vale do rio Supe, perto da costa do Peru. Tem grandes plataformas piramidais e praças circulares rebaixadas, sinal de trabalho organizado.","Não usava cerâmica. A economia juntava algodão irrigado e pesca no litoral: redes de algodão traziam peixe, que circulava para o interior. Foram achadas flautas e um conjunto de cordões interpretado como quipo."],
+"Val":["Floresceu onde hoje estão o Paquistão e o noroeste da Índia. Mohenjo-daro e Harappa tinham ruas planejadas, poços, banheiros e canais de esgoto.","Não se identificaram com segurança palácios de reis, e a escrita segue sem decifração. O declínio é associado a mudanças no clima e nos rios, com as pessoas migrando para aldeias."],
+"Ger":["Eram vários povos do norte e centro da Europa, sem um Estado único. Viviam da agricultura e do gado, e chefes guerreiros reuniam seguidores leais.","Muitos serviram no exército romano. Nos séculos IV e V, grupos se instalaram dentro do império: visigodos na Ibéria, vândalos no norte da África, ostrogodos na Itália, anglos e saxões na Britânia."],
+"Fra":["Vindos da região do baixo Reno, expandiram-se pela Gália. O batismo de Clóvis, por volta de 500, aproximou o reino da Igreja de Roma.","Depois dos reis merovíngios veio a dinastia carolíngia. Carlos Magno governou grande parte da Europa ocidental e incentivou escolas e cópias de livros. O Tratado de Verdun (843) dividiu o império entre seus netos."],
+"Rei":["Na África, o Mali enriqueceu com o ouro e o comércio pelo Saara; a peregrinação de Mansa Musa a Meca ficou famosa. Os maias formavam cidades-Estado na Mesoamérica.","Os astecas dominaram o centro do México, e os incas governaram os Andes a partir de Cusco. Guerras, alianças locais com os europeus e epidemias explicam a queda rápida dos dois impérios. Povos maias vivem até hoje."],
+"Biz":["Era o Império Romano do Oriente, de cultura grega e fé cristã. Constantinopla controlava a passagem entre o Mar Negro e o Mediterrâneo.","Justiniano (527–565) reuniu o direito romano e ergueu Santa Sofia. Em 1054, as igrejas de Roma e Constantinopla se separaram. A cidade foi saqueada por cruzados em 1204 e tomada pelos otomanos em 1453."],
+"Hun":["Cavaleiros nômades que chegaram à Europa oriental por volta de 370; sua origem exata ainda é debatida. Lutavam montados, com arcos compostos.","Sob Átila, cobraram tributos de Roma e invadiram a Gália e a Itália. Após a morte dele, em 453, a confederação se desfez rapidamente."],
+"Mun":["Maomé pregou o islã na Arábia; após sua morte, em 632, os califados se expandiram da Ibéria à Ásia Central. Bagdá reuniu tradutores e cientistas.","Na Europa cristã, predominavam o campo, os senhores e a Igreja. A partir do século XI, comércio e cidades cresceram, surgiram universidades, e houve as Cruzadas. A peste de 1347 matou cerca de um terço dos europeus."],
+"Esl":["Povos agricultores que se espalharam pelo leste, centro e sudeste da Europa. Dividem-se em orientais, ocidentais e do sul.","No século IX, Cirilo e Metódio criaram o alfabeto glagolítico; o cirílico surgiu depois, entre seus discípulos. A Rus de Kiev adotou o cristianismo ortodoxo em 988 e é raiz comum de russos, ucranianos e bielorrussos."],
+"Mou":["Em 711, forças lideradas por Tariq cruzaram o estreito e venceram os visigodos. A região ficou conhecida como al-Andalus, onde viveram muçulmanos, cristãos e judeus, com períodos de convivência e de conflito.","Os reinos cristãos avançaram por séculos, na chamada Reconquista. Portugal formou-se nesse processo. Granada caiu em 1492."],
+"Vik":["Eram agricultores, artesãos, comerciantes e guerreiros da atual Dinamarca, Noruega e Suécia. Seus barcos rasos navegavam em mar aberto e subiam rios.","Atacaram mosteiros, fundaram povoados na Islândia e Groenlândia e negociaram até Constantinopla. Com o tempo, adotaram o cristianismo e formaram reinos. Não há prova de capacetes com chifres."],
+"Mon":["Temujin uniu as tribos e recebeu o título de Gengis Khan em 1206. A cavalaria móvel e disciplinada conquistou da China à Europa oriental.","As campanhas arrasaram cidades e causaram enorme número de mortes. Depois, o império se dividiu em canatos. Marco Polo viajou à corte de Kublai, fundador da dinastia Yuan na China."],
+"Tur":["Começaram como um principado na Anatólia e avançaram pelos Bálcãs. Mehmed II tomou Constantinopla em 1453.","Solimão (1520–1566) levou o império ao auge. Comunidades religiosas tinham certa autonomia, pagando impostos próprios. Enfraquecido, lutou na Primeira Guerra; a República da Turquia nasceu em 1923."],
+"Ren":["O Renascimento retomou estudos gregos e romanos e valorizou o ser humano, com Leonardo da Vinci e Michelangelo. A Reforma de Lutero (1517) dividiu a cristandade ocidental.","Portugal e Espanha abriram rotas oceânicas. Para os povos indígenas, a conquista trouxe guerras e doenças; milhões de africanos foram levados à força para as Américas, muitos para o Brasil."],
+"Rev":["Começou na Grã-Bretanha, com máquinas têxteis, carvão e vapor. Fábricas mudaram o ritmo de trabalho; jornadas longas e trabalho infantil levaram à organização dos trabalhadores.","O Iluminismo inspirou revoluções e independências. No século XIX, potências europeias repartiram grande parte da África e da Ásia. O Brasil foi o último país das Américas a abolir a escravidão."],
+"Séc":["A Primeira Guerra (1914–1918), a crise de 1929 e a Segunda Guerra (1939–1945), com o Holocausto e as bombas atômicas, marcaram o período. A Revolução Russa criou a União Soviética.","Na Guerra Fria, EUA e URSS disputaram influência. Colônias na África e na Ásia se tornaram independentes. O Brasil passou por ditaduras e redemocratização, com a Constituição de 1988. A URSS acabou em 1991."],
+"Era":["A internet e o celular mudaram o trabalho, o estudo e a convivência. A produção se espalhou por cadeias globais, e a China ganhou grande peso econômico.","Entre os marcos estão a crise financeira de 2008, a pandemia de covid-19 e o avanço da inteligência artificial. O aquecimento global exige cooperação entre países. Este capítulo ainda está sendo escrito."]});
+function estudo(n){const k=n.slice(0,3),q=T[k]||n,g=s=>"https://www.google.com/search?q="+encodeURIComponent(q+" site:"+s);
+const ls=[["Wikipédia","https://pt.wikipedia.org/w/index.php?search="+encodeURIComponent(q)],["Brasil Escola",g("brasilescola.uol.com.br")],["Guia do Estudante",g("guiadoestudante.abril.com.br")],["Superinteressante",g("super.abril.com.br")]];
+return`<details><summary>Estudo aprofundado</summary>${(A[k]||[]).map(p=>`<p>${p}</p>`).join("")}<p>Pesquisar em: ${ls.map(([a,u])=>`<a href="${u}" target="_blank" rel="noopener">${a}</a>`).join(" · ")}</p></details>`}
+show("tudo");meus();
+</script></body></html>
