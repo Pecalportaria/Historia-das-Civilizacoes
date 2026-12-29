@@ -2,6 +2,9 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>O Fio das Civilizações</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f1f20">
+<link rel="icon" href="icon-192.png">
 <meta name="claude:search" content="Linha do tempo ilustrada da história das civilizações e das cidades, da pré-história à era digital. O leitor segue fios temáticos e escreve os próprios elos entre as épocas. Visual de gravuras e um rio do tempo.">
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -212,4 +215,5 @@ function estudo(n){const k=n.slice(0,3),q=T[k]||n,g=s=>"https://www.google.com/s
 const ls=[["Wikipédia","https://pt.wikipedia.org/w/index.php?search="+encodeURIComponent(q)],["Brasil Escola",g("brasilescola.uol.com.br")],["Guia do Estudante",g("guiadoestudante.abril.com.br")],["Superinteressante",g("super.abril.com.br")]];
 return`<details><summary>Estudo aprofundado</summary>${(A[k]||[]).map(p=>`<p>${p}</p>`).join("")}<p>Pesquisar em: ${ls.map(([a,u])=>`<a href="${u}" target="_blank" rel="noopener">${a}</a>`).join(" · ")}</p></details>`}
 show("tudo");meus();
-</script></body></html>
+</script><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js")</script>
+</body></html>
